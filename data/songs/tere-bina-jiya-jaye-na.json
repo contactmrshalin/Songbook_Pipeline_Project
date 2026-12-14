@@ -1,0 +1,103 @@
+{
+  "id": "tere-bina-jiya-jaye-na",
+  "title": "Tere Bina Jiya Jaye Na",
+  "export": true,
+  "info": [
+    "Movie: Ghar (1978)",
+    "Singer: Lata Mangeshkar",
+    "Music: R D Burman",
+    "Lyrics: Gulzar",
+    "Raag: Khamaj",
+    "Thaat: Khamaj"
+  ],
+  "thumbnail": "images/tere-bina-jiya-jaye-na.jpg",
+  "background": "images/tere-bina-jiya-jaye-na.jpg",
+  "sections": [
+    {
+      "name": "STHAYI",
+      "lines": [
+        {
+          "lyrics": "Tere | bina | jiya | jaaye na",
+          "indian": "G P | G RR~S | SR | GPG R..."
+        },
+        {
+          "lyrics": "Tere | bina | jiya | jaaye na",
+          "indian": "R~M | R~S~,N | ,NS | RMR S..."
+        },
+        {
+          "lyrics": "Bin | tere | tere | bin | saajana",
+          "indian": "S | S S~,D | ,D,D | S~,N | ,N,N M~R...gMR"
+        },
+        {
+          "lyrics": "Saans | mein | saans | aaye na | o o o",
+          "indian": "M M | M | M...P | M~G G... | PG RSRG SRG SRG SRG"
+        },
+        {
+          "lyrics": "Tere bina jiya jaaye na (2)",
+          "indian": ""
+        },
+        {
+          "lyrics": "Jab bhi | kayaalon | mein | tuu | aaye",
+          "indian": "S G | MP...P~M | M~G | R~S | S S"
+        },
+        {
+          "lyrics": "Mere | badan se | kushbuu | aaye",
+          "indian": "S r | G M M | MP MG | GG"
+        }
+      ]
+    },
+    {
+      "name": "INTERLUDE:",
+      "lines": [
+        {
+          "lyrics": "",
+          "indian": "S(r)SN S..."
+        },
+        {
+          "lyrics": "",
+          "indian": "P d n"
+        },
+        {
+          "lyrics": "",
+          "indian": "M PMG MPd"
+        },
+        {
+          "lyrics": "",
+          "indian": "d PG"
+        },
+        {
+          "lyrics": "Jab bhi | kayaalon | mein | tuu | aaye",
+          "indian": "S G | M D~P P...M | M~G | R~S | S S"
+        },
+        {
+          "lyrics": "Mere | badan se | kushbuu | aaye",
+          "indian": "S r | G M M | MP M~G | G G...~g"
+        },
+        {
+          "lyrics": "mahake | badan | mein",
+          "indian": "gg | Rg | g"
+        },
+        {
+          "lyrics": "raha | na | jaaye",
+          "indian": "gP | M~g | R R (music : {RSNDP})"
+        },
+        {
+          "lyrics": "raha | jaaye | na",
+          "indian": ",P,P,D | ,N(S),N ,D,N S...."
+        }
+      ]
+    }
+  ],
+  "description": "A hauntingly melancholic masterpiece composed by R.D. Burman and voiced with exquisite vulnerability by Lata Mangeshkar. Based on Raag Khamaj, this song brilliantly captures the heavy void of separation and the lingering trauma of tragedy within a domestic setting.",
+  "trivia": [
+    "Director Manik Chatterjee specifically wanted a song that conveyed psychological trauma and emotional displacement following a violent intrusion into a young couple's home.",
+    "Lata Mangeshkar's rendition is often cited by vocal coaches as a masterclass in controlled breath and understated despair, avoiding melodrama while conveying profound grief.",
+    "The song's melody uses a distinct semi-classical cadence in the antara that seamlessly blends light-classical folk elements with western violin arrangements characteristic of R.D. Burman's 70s style.",
+    "Ghar (1978) remains a landmark film in parallel-mainstream Hindi cinema, and its soundtrack is widely regarded as one of the finest collaborations between Gulzar, R.D. Burman, and Lata Mangeshkar."
+  ],
+  "meaning": {
+    "coreTheme": "The song explores the agonizing aftermath of profound trauma and the painful inability to move on when a familiar world shatters overnight. It reflects the emotional numbness and constant yearning for a partner when a house feels inexplicably empty and hostile.",
+    "lyricSymbolism": "Gulzar uses everyday domestic imagery—the unlit lamps, the silent corridors, the echoing footsteps—as objective correlatives for inner emptiness. The recurring phrase 'Tere bina jiya jaye na' acts as a rhythmic anchor symbolizing a heartbeat that refuses to stop despite the soul having already withered."
+  },
+  "musicxml": "musicxml/tere-bina-jiya-jaye-na.musicxml"
+}
