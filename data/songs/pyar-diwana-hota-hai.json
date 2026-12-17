@@ -3,93 +3,119 @@
   "title": "Pyar Diwana Hota Hai",
   "export": true,
   "info": [
-    "Film/Artist: Kati Patang",
     "Singer: Kishore Kumar",
-    "Music: R.D. Burman",
-    "Lyrics: Anand Bakshi",
-    "Raag: Yaman Kalyan",
-    "Thaat: Kalyan",
-    "Year: 1971"
+    "Lyricist: Anand Bakshi",
+    "Music: R D Burman",
+    "Movie: Kati Patang (1970)",
+    "Raag: Bageshri",
+    "Thaat: Kafi"
   ],
   "thumbnail": "images/pyar-diwana-hota-hai.jpg",
   "background": "images/pyar-diwana-hota-hai.jpg",
   "sections": [
     {
-      "name": "STHAYI",
+      "name": "PRELUDE:",
       "lines": [
         {
-          "lyrics": "Pyaar deewaana hota hai mastaana hotaa hai",
-          "indian": "Ni Re' Ni Pa Dha Sa' Dha ma Pa Ni Dha Sa' Ni"
+          "lyrics": "Piano:",
+          "indian": "S D | S N D P M G"
         },
         {
-          "lyrics": "Har khushee se har gam se beegana hotaa haii",
-          "indian": "Ni Re' Ni Pa Dha Sa' Dha ma Pa Ni Dha Pa Pa"
+          "lyrics": "",
+          "indian": "S R(G)RS P | S R(G)RS D | G MPMR n"
         },
         {
-          "lyrics": "Pyaar deewaana hota hai mastaana hotaa hai",
-          "indian": "Ni Re' Ni Pa Dha Sa' Dha ma Pa Ni Dha Sa' Ni"
+          "lyrics": "Piano:",
+          "indian": "nDPMGRS"
+        }
+      ]
+    },
+    {
+      "name": "MUKHDA:",
+      "lines": [
+        {
+          "lyrics": "Pyaar | diwaana | hota | hai",
+          "indian": "G | P G(M)G G~S | R RM | R~N"
         },
         {
-          "lyrics": "Har khushee se har gam se beegana hotaa haii",
-          "indian": "Ni Re' Ni Pa Dha Sa' Dha ma Pa Ni Dha Pa Pa"
+          "lyrics": "mastaana | hota | hai",
+          "indian": "nSG | RGM | G"
         },
         {
-          "lyrics": "Shama kehe parawanee see",
-          "indian": "Ni Sa' Re' Ni Sa' Re' Re' Re' Re' Re'"
+          "lyrics": "Har | khushi | se | har | gam | se",
+          "indian": "G | PG(M)G | G~S | R | RM | R"
         },
         {
-          "lyrics": "Pare chalaa jaa",
-          "indian": "Ni Re' Pa' ma' Ga': ."
+          "lyrics": "begaana | hota | hai",
+          "indian": "n S G | R S | S"
+        }
+      ]
+    },
+    {
+      "name": "INTERLUDE:",
+      "lines": [
+        {
+          "lyrics": "Violins:",
+          "indian": "SSR | GD | GDD | NS | DGS | MGR"
         },
         {
-          "lyrics": "Meree tarah jal jaayegaa",
-          "indian": "ma' Ga' Re' ma' Ga' Re' Re' Re' Re' Re'"
+          "lyrics": "Piano:",
+          "indian": "DPM | GD | GDG | MD | MDM"
         },
         {
-          "lyrics": "Yahaa nahee aa",
-          "indian": "Dha Ni Re' Sa' Ni: ."
+          "lyrics": "Violins:",
+          "indian": "GDN | SNDP | MGP"
+        }
+      ]
+    },
+    {
+      "name": "ANTARA 1:",
+      "lines": [
+        {
+          "lyrics": "Shama | kahe |parawaane | se",
+          "indian": "G MP | G MP | P P P | P"
         },
         {
-          "lyrics": "Shama kehe parawanee see",
-          "indian": "Ni Sa' Re' Ni Sa' Re' Re' Re' Re' Re'"
+          "lyrics": "pare | chala | ja",
+          "indian": "G PG | P Dn | D.."
         },
         {
-          "lyrics": "Pare chalaa jaa",
-          "indian": "Ni Re' Pa' ma' Ga': ."
+          "lyrics": "Meri | tarah | jal | jaaega,",
+          "indian": "n D P | n D P | P | P P P P"
         },
         {
-          "lyrics": "Meree tarah jal jaayegaa",
-          "indian": "ma' Ga' Re' ma' Ga' Re' Re' Re' Re' Re'"
+          "lyrics": "yahaan | nahi, | aa",
+          "indian": "R RGR | G M | G...M{RGR}S"
         },
         {
-          "lyrics": "Yahaa nahee aa",
-          "indian": "Dha Ni Re' Sa' Ni: ."
+          "lyrics": "Wo | nahin | sunta,",
+          "indian": "G | P G | S R"
         },
         {
-          "lyrics": "Woh nahee sunataa usakoo jal janaa hota haii",
-          "indian": "Ni Re' Ni Pa Dha Sa' Dha ma Pa Ni Dha Sa' Ni"
+          "lyrics": "us ko | jal | jaana | hota | hai",
+          "indian": "R M R | n | S G | R(G)M | G"
         },
         {
-          "lyrics": "Har khushee se har gam se beegana hotaa haii",
-          "indian": "Ni Re' Ni Pa Dha Sa' Dha ma Pa Ni Dha Pa Pa"
+          "lyrics": "Har | khushi | se | har | gam | se",
+          "indian": "G | P G (M)G | G~S | R | R M | R"
         },
         {
-          "lyrics": "Pyaar deewaana hota hai mastaana hotaa hai",
-          "indian": "Ni Re' Ni Pa Dha Sa' Dha ma Pa Ni Dha Sa' Ni"
-        },
-        {
-          "lyrics": "Har khushee se har gam se beegana hotaa haii",
-          "indian": "Ni Re' Ni Pa Dha Sa' Dha ma Pa Ni Dha Pa Pa"
+          "lyrics": "begaana | hota | hai",
+          "indian": "n S G | R S | S"
         }
       ]
     }
   ],
-  "description": "This evergreen classic from 'Kati Patang' is a quintessential romantic anthem, beautifully sung by Kishore Kumar and picturised on the charismatic Rajesh Khanna. R.D. Burman's composition, with its simple yet profound melody, perfectly captures the innocent and all-consuming nature of love. It remains a beloved song for its timeless appeal and heartwarming sentiment.",
+  "description": "A timeless romantic classic that captures the bittersweet essence of unconditional love and heartbreak. Kishore Kumar's soulful delivery combined with R.D. Burman's melancholic yet melodic composition makes this a masterclass in emotional expression.",
   "trivia": [
-    "The song is widely considered one of Kishore Kumar's most iconic and enduring hits, solidifying his status as 'The Voice of Rajesh Khanna'.",
-    "R.D. Burman's innovative arrangement features a distinctive use of accordion and a light, breezy rhythm that became a hallmark of his early 70s sound.",
-    "Lyricist Anand Bakshi's simple yet deeply philosophical lines about love's irrationality resonated deeply with audiences and contributed significantly to the song's success.",
-    "Despite its popular film song structure, many classical musicians identify a strong influence of Raag Yaman Kalyan in its melodic progression, particularly in the ascending phrases."
+    "Rajesh Khanna's iconic lip-syncing style, featuring a guitar prop in a snowy landscape, became a defining romantic image in 1970s Bollywood.",
+    "The song is heavily influenced by Raag Bageshri, which is traditionally performed late at night and is known for invoking a mood of quiet introspection and longing.",
+    "Asha Bhosle also recorded a solo version of this song for the same film, though Kishore Kumar's version achieved far greater commercial success and popularity.",
+    "Kati Patang was a massive box office hit, and its music album played a pivotal role in cementing Rajesh Khanna's superstardom."
   ],
+  "meaning": {
+    "coreTheme": "The song explores the irrational, all-consuming, and often painful nature of romantic love, comparing lovers to carefree souls who embrace suffering willingly. It reflects the emotional turmoil of the protagonist who is hopelessly in love despite knowing the path is fraught with heartache.",
+    "lyricSymbolism": "Anand Bakshi uses the powerful metaphor of a 'diwana' (madman/free spirit) who transcends societal norms and boundaries for the sake of love. Lines like 'mastana hota hai' evoke a state of blissful intoxication, where the lover is oblivious to worldly pain and judgment."
+  },
   "musicxml": "musicxml/pyar-diwana-hota-hai.musicxml"
 }
