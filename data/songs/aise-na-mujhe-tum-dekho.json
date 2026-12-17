@@ -1,0 +1,91 @@
+{
+  "id": "aise-na-mujhe-tum-dekho",
+  "title": "Aise Na Mujhe Tum Dekho",
+  "export": true,
+  "info": [
+    "Singer: Kishore Kumar",
+    "Music: R D Burman",
+    "Movie: Darling Darling (1977)",
+    "Flute: A#",
+    "Lyrics: Anand Bakshi",
+    "Raag: Shivranjani",
+    "Thaat: Kalyan",
+    "Year: 1977"
+  ],
+  "thumbnail": "images/aise-na-mujhe-tum-dekho.jpg",
+  "background": "images/aise-na-mujhe-tum-dekho.jpg",
+  "sections": [
+    {
+      "name": "STHAYI",
+      "lines": [
+        {
+          "lyrics": "Aise | Na | Mujhe | Tum | Dekho",
+          "indian": "(S)~,D ,N | S | ,D ,N | S ,D | ,N ,N"
+        },
+        {
+          "lyrics": "Seene | Se | Laga | Loonga",
+          "indian": "S~,D ,N | S | ,D ,N | S R"
+        },
+        {
+          "lyrics": "Tumko | Main | Chura | Loonga | Tumse",
+          "indian": "S ,N ,D | ,N | S R | S ,N ,D | ,N S R"
+        },
+        {
+          "lyrics": "Dil | Mein | Chhupa | Loonga",
+          "indian": ",D | ,D | R S | ,N ,N"
+        },
+        {
+          "lyrics": "Hmm Hmm",
+          "indian": "g... G g ..... G"
+        },
+        {
+          "lyrics": "Tere | Dil Se | Ae Dilbar | Dil",
+          "indian": "G GM | P P | D~P D~P M | P D"
+        },
+        {
+          "lyrics": "Mera | Kehta | Hain",
+          "indian": "N~D N~D | PM PD | P"
+        },
+        {
+          "lyrics": "Pyar Ke | Dushman | Log | Mujhe | Dar",
+          "indian": "G M | PP | D~P D~P | MM | M"
+        },
+        {
+          "lyrics": "Lagta | Rehta | Hain",
+          "indian": "MPPM | G~R R | G"
+        },
+        {
+          "lyrics": "Thamlo | Tum | Meri | Baahein",
+          "indian": "RG | M | MGR | RSN"
+        },
+        {
+          "lyrics": "Main | Tumhe | Sambhaloonga",
+          "indian": "N | MP | PM GG"
+        },
+        {
+          "lyrics": "Tumko | Main | Chura | Loonga | Tumse",
+          "indian": "N D | N | S R | SN D | N S R"
+        },
+        {
+          "lyrics": "Dil | Mein | Chhupa | Loonga",
+          "indian": "D | D | R S | N N"
+        },
+        {
+          "lyrics": "Aise Na Mujhe Tum Dekho",
+          "indian": ""
+        }
+      ]
+    }
+  ],
+  "description": "A seductive and playful romantic ballad composed by R.D. Burman and brought to life by Kishore Kumar's effortless charm. The song is famous for its breezy rhythm, captivating flute motifs, and innocent yet flirtatious tone that defines 1970s Bollywood romance.",
+  "trivia": [
+    "The song is based on Raag Shivranjani, a pentatonic scale widely used in Indian cinema for romantic and melancholic melodies.",
+    "Dev Anand plays the charismatic lead in 'Darling Darling' (1977), making this track a signature addition to his legendary romantic filmography.",
+    "R.D. Burman cleverly uses minimalist instrumentation in the verses to highlight Kishore Kumar's nuanced vocal delivery before opening up into a rich, melodic chorus."
+  ],
+  "meaning": {
+    "coreTheme": "The song captures the delightful nervousness and playful tension of early romantic attraction, where a simple gaze from a lover leaves the protagonist flustered and spellbound. It embodies the classic Bollywood trope of gentle teasing and innocent courtship.",
+    "lyricSymbolism": "Anand Bakshi uses imagery of a wandering heart and the metaphor of eyes stealing someone's peace of mind to describe falling in love. Phrases like 'Aise na mujhe tum dekho' (Don't look at me like that) express a feigned shyness that actually invites deeper intimacy."
+  },
+  "musicxml": "musicxml/aise-na-mujhe-tum-dekho.musicxml"
+}
